@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/item.mp3-5a01e587610002baba77d1a5b29ab00c.mp3str"
+
+[deps]
+
+source_file="res://assets/downloaded/tiny_rpg_forest/extracted/tiny-RPG-forest-files/Demo/assets/sound/item.mp3"
+dest_files=[ "res://.import/item.mp3-5a01e587610002baba77d1a5b29ab00c.mp3str" ]
+
+[params]
+
+loop=true
+loop_offset=0

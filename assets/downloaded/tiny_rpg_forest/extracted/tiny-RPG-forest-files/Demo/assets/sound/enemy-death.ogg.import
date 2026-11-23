@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/enemy-death.ogg-a475cd6301212dabb1815c1c0cac0d13.oggstr"
+
+[deps]
+
+source_file="res://assets/downloaded/tiny_rpg_forest/extracted/tiny-RPG-forest-files/Demo/assets/sound/enemy-death.ogg"
+dest_files=[ "res://.import/enemy-death.ogg-a475cd6301212dabb1815c1c0cac0d13.oggstr" ]
+
+[params]
+
+loop=true
+loop_offset=0

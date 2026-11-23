@@ -1,0 +1,30 @@
+[gd_scene load_steps=5 format=2]
+
+[ext_resource path="res://world/props/houses/houses/shrine.png" type="Texture" id=1]
+[ext_resource path="res://vfx/light_soft.png" type="Texture" id=2]
+
+[sub_resource type="CanvasItemMaterial" id=2]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id=1]
+extents = Vector2( 148.034, 107.296 )
+
+[node name="Shrine" type="StaticBody2D"]
+
+[node name="Sprite" type="Sprite" parent="."]
+position = Vector2( 1, -143 )
+scale = Vector2( 1.12621, 1.15643 )
+texture = ExtResource( 1 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2( 3.51625, -93.4432 )
+scale = Vector2( 1.12621, 1.15643 )
+shape = SubResource( 1 )
+
+[node name="Glow" type="Sprite" parent="."]
+modulate = Color( 1, 0.76, 0.45, 0.55 )
+material = SubResource( 2 )
+position = Vector2( 1, -120 )
+z_index = -1
+scale = Vector2( 2.2, 2.2 )
+texture = ExtResource( 2 )

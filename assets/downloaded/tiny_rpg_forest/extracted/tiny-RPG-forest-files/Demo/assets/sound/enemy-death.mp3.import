@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/enemy-death.mp3-352bad0d03fc96a149813e68d21ed918.mp3str"
+
+[deps]
+
+source_file="res://assets/downloaded/tiny_rpg_forest/extracted/tiny-RPG-forest-files/Demo/assets/sound/enemy-death.mp3"
+dest_files=[ "res://.import/enemy-death.mp3-352bad0d03fc96a149813e68d21ed918.mp3str" ]
+
+[params]
+
+loop=true
+loop_offset=0

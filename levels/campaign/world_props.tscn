@@ -1,0 +1,755 @@
+[gd_scene load_steps=2 format=2]
+
+[ext_resource path="res://world/props/trees/tree.tscn" type="PackedScene" id=1]
+
+[node name="WorldProps" type="YSort"]
+
+[node name="Tree0" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 8623.22, -208.508 )
+
+[node name="Tree1" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 3263.9, 2747.35 )
+
+[node name="Tree2" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4863.22, 3339.31 )
+
+[node name="Tree3" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 8954.46, 2139.99 )
+
+[node name="Tree4" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4667.62, 3578.29 )
+
+[node name="Tree5" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7694.92, -1124.9 )
+
+[node name="Tree6" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4093.01, -96.8627 )
+
+[node name="Tree7" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 8795.06, -162.13 )
+
+[node name="Tree8" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7482.91, 3516.76 )
+
+[node name="Tree9" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 6507.65, 2941.06 )
+
+[node name="Tree10" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 3723.22, -1024.47 )
+
+[node name="Tree11" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9709.96, 2107.81 )
+
+[node name="Tree12" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 3915.63, 2555.31 )
+
+[node name="Tree13" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4478.82, 2767.98 )
+
+[node name="Tree14" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9324.24, 858.353 )
+
+[node name="Tree15" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5596.9, 3642.43 )
+
+[node name="Tree16" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10634.2, 2346.23 )
+
+[node name="Tree17" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4847.24, -163.767 )
+
+[node name="Tree18" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 3277.02, -100.671 )
+
+[node name="Tree19" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10492, 157.208 )
+
+[node name="Tree20" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5165.91, 3274.24 )
+
+[node name="Tree21" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7596.71, 3612.12 )
+
+[node name="Tree22" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4108.86, -1107.54 )
+
+[node name="Tree23" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5836.21, 2910.62 )
+
+[node name="Tree24" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9402.06, 2142.39 )
+
+[node name="Tree25" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7086.9, 3407.96 )
+
+[node name="Tree26" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9070.12, 238.216 )
+
+[node name="Tree27" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 3341.53, 3630.6 )
+
+[node name="Tree28" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4395.83, -1156.13 )
+
+[node name="Tree29" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5595.59, 3438.01 )
+
+[node name="Tree30" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4555.5, 2558.54 )
+
+[node name="Tree31" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 3227.21, 2874.68 )
+
+[node name="Tree32" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 6314.28, 2941.55 )
+
+[node name="Tree33" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5615.33, 2796.39 )
+
+[node name="Tree34" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9322.65, 447.629 )
+
+[node name="Tree35" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4410.56, -611.31 )
+
+[node name="Tree36" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4271.65, 3677.15 )
+
+[node name="Tree37" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7290.25, 3562.9 )
+
+[node name="Tree38" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9676.53, -1154.06 )
+
+[node name="Tree39" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 8298.42, 2571.2 )
+
+[node name="Tree40" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9915.13, 3678.41 )
+
+[node name="Tree41" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7323.94, 2959.05 )
+
+[node name="Tree42" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7419.12, 3658.33 )
+
+[node name="Tree43" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7258.57, 3387.85 )
+
+[node name="Tree44" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5437.42, -114.455 )
+
+[node name="Tree45" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10700.6, -480.197 )
+
+[node name="Tree46" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4782.39, 3210.77 )
+
+[node name="Tree47" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 6207.07, 3629.87 )
+
+[node name="Tree48" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4237.34, -1153.41 )
+
+[node name="Tree49" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 3518.93, 3484.59 )
+
+[node name="Tree50" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4015.69, 2620.99 )
+
+[node name="Tree51" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9038.47, 1612.86 )
+
+[node name="Tree52" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5963.53, 2668.25 )
+
+[node name="Tree53" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10717.4, 79.668 )
+
+[node name="Tree54" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10671.4, 3039.92 )
+
+[node name="Tree55" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5341.42, -68.1798 )
+
+[node name="Tree56" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 6383.55, 3631.09 )
+
+[node name="Tree57" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9692.24, 205.404 )
+
+[node name="Tree58" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 3567.79, 2989.73 )
+
+[node name="Tree59" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4266.61, -850.798 )
+
+[node name="Tree60" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 3950.91, -83.6799 )
+
+[node name="Tree61" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9118.25, 891.011 )
+
+[node name="Tree62" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10639.7, -897.936 )
+
+[node name="Tree63" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10653.9, 3307.18 )
+
+[node name="Tree64" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7403.03, -101.356 )
+
+[node name="Tree65" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5946.83, 3660.81 )
+
+[node name="Tree66" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4299.33, -1008.07 )
+
+[node name="Tree67" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 3818.98, 3485.21 )
+
+[node name="Tree68" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 6668.97, 3583.84 )
+
+[node name="Tree69" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4971.31, 3247.66 )
+
+[node name="Tree70" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9070.1, 1708.84 )
+
+[node name="Tree71" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5470.24, 2635.48 )
+
+[node name="Tree72" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9069.23, 1820.66 )
+
+[node name="Tree73" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9565.12, 2138.02 )
+
+[node name="Tree74" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5788.01, -1123.73 )
+
+[node name="Tree75" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10346.2, 173.324 )
+
+[node name="Tree76" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4029.03, 3483.79 )
+
+[node name="Tree77" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 6396.92, -1105.71 )
+
+[node name="Tree78" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 3343.01, 3437.83 )
+
+[node name="Tree79" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5962.63, 3418.66 )
+
+[node name="Tree80" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10029.9, 3629.54 )
+
+[node name="Tree81" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4524.78, -434.842 )
+
+[node name="Tree82" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9182.5, 2989.04 )
+
+[node name="Tree83" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 8893, -176.27 )
+
+[node name="Tree84" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9935.39, -1140.74 )
+
+[node name="Tree85" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7565.5, -1155.35 )
+
+[node name="Tree86" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5354.33, 3307.88 )
+
+[node name="Tree87" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9455.95, 3583.38 )
+
+[node name="Tree88" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7039.74, 2654.56 )
+
+[node name="Tree89" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4508.37, 2671.73 )
+
+[node name="Tree90" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5995.13, -1186.98 )
+
+[node name="Tree91" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5709.68, -83.6098 )
+
+[node name="Tree92" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 3548.97, -148.579 )
+
+[node name="Tree93" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4799.39, -1123.83 )
+
+[node name="Tree94" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9118.57, 90.3495 )
+
+[node name="Tree95" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9116.56, 2267.59 )
+
+[node name="Tree96" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10092, 2187.8 )
+
+[node name="Tree97" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7773.73, 2604.11 )
+
+[node name="Tree98" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4111.71, 3627.95 )
+
+[node name="Tree99" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5995.05, 3546.61 )
+
+[node name="Tree100" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7806.16, -1186.2 )
+
+[node name="Tree101" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 6767.21, 3517.84 )
+
+[node name="Tree102" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 6655.1, -1170.08 )
+
+[node name="Tree103" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5995.5, -68.9095 )
+
+[node name="Tree104" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5035.21, -116.323 )
+
+[node name="Tree105" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 6715.4, -210.763 )
+
+[node name="Tree106" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9343.33, 220.376 )
+
+[node name="Tree107" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7311.39, -146.925 )
+
+[node name="Tree108" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9246.73, 1965.25 )
+
+[node name="Tree109" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 6911, 2668.64 )
+
+[node name="Tree110" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9020.49, 909.717 )
+
+[node name="Tree111" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10719.3, -356.793 )
+
+[node name="Tree112" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7274.63, 2590.73 )
+
+[node name="Tree113" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10684.2, -20.298 )
+
+[node name="Tree114" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10669.5, -723.484 )
+
+[node name="Tree115" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5215.51, 3661.92 )
+
+[node name="Tree116" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7149.88, 3662 )
+
+[node name="Tree117" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9342.64, 1997.54 )
+
+[node name="Tree118" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4845.5, 3612.04 )
+
+[node name="Tree119" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9854.87, 191.985 )
+
+[node name="Tree120" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 6527.77, 3628.97 )
+
+[node name="Tree121" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5884.98, -178.304 )
+
+[node name="Tree122" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7213.41, -212.674 )
+
+[node name="Tree123" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9183.11, 2734 )
+
+[node name="Tree124" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7755.91, -192.374 )
+
+[node name="Tree125" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5003.27, 3035.65 )
+
+[node name="Tree126" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 8062.3, 2555.28 )
+
+[node name="Tree127" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10252.7, 3563.07 )
+
+[node name="Tree128" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9052.41, -160.923 )
+
+[node name="Tree129" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10207.9, 254.369 )
+
+[node name="Tree130" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10235.3, 156.239 )
+
+[node name="Tree131" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5646.11, -1138.34 )
+
+[node name="Tree132" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 8047.15, -113.274 )
+
+[node name="Tree133" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 3805.87, 3614.7 )
+
+[node name="Tree134" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9966.63, 170.3 )
+
+[node name="Tree135" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9949.15, 2191.5 )
+
+[node name="Tree136" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4107.58, 2749.51 )
+
+[node name="Tree137" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10682.9, -577.192 )
+
+[node name="Tree138" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10543.5, 3676.88 )
+
+[node name="Tree139" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 3995.52, -1093.19 )
+
+[node name="Tree140" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5869.97, 2799.55 )
+
+[node name="Tree141" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 6842.51, 2558 )
+
+[node name="Tree142" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 6587.39, 2607.89 )
+
+[node name="Tree143" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10026.2, -1109.28 )
+
+[node name="Tree144" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9163.66, -1088.03 )
+
+[node name="Tree145" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10461.3, -1125.43 )
+
+[node name="Tree146" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 3759.58, -1187.09 )
+
+[node name="Tree147" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9131.17, 573.461 )
+
+[node name="Tree148" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9498.87, 157.356 )
+
+[node name="Tree149" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4959.93, -1155.78 )
+
+[node name="Tree150" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7149.47, -1137.31 )
+
+[node name="Tree151" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5199.09, -1171.79 )
+
+[node name="Tree152" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7470.14, -179.294 )
+
+[node name="Tree153" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10636.9, 2926.42 )
+
+[node name="Tree154" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 3788.57, -947.819 )
+
+[node name="Tree155" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 6605.19, -209.34 )
+
+[node name="Tree156" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5755.16, 3354.51 )
+
+[node name="Tree157" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 8652.86, 2590.16 )
+
+[node name="Tree158" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5100.69, -1138.3 )
+
+[node name="Tree159" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4508.9, -592.343 )
+
+[node name="Tree160" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9802.58, 3580.58 )
+
+[node name="Tree161" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7403.77, 3374.35 )
+
+[node name="Tree162" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 3294.79, -1137.84 )
+
+[node name="Tree163" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5212.12, -129.534 )
+
+[node name="Tree164" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4668.23, 3453.52 )
+
+[node name="Tree165" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9162.09, 3483.55 )
+
+[node name="Tree166" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4540.63, -1075.35 )
+
+[node name="Tree167" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 6891.58, 3645.09 )
+
+[node name="Tree168" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5851.11, 2555.65 )
+
+[node name="Tree169" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10333.8, 2123.64 )
+
+[node name="Tree170" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 3743.79, -82.0026 )
+
+[node name="Tree171" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4524.77, 3402.08 )
+
+[node name="Tree172" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 3644.53, 3469.58 )
+
+[node name="Tree173" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 3423.14, 2925.07 )
+
+[node name="Tree174" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10349, 3596.21 )
+
+[node name="Tree175" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 8846.39, -1125.96 )
+
+[node name="Tree176" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7547.37, 2765.88 )
+
+[node name="Tree177" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7535.86, 2603.1 )
+
+[node name="Tree178" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10030.3, 251.915 )
+
+[node name="Tree179" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4587.52, -322.381 )
+
+[node name="Tree180" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 3484.05, 3596.29 )
+
+[node name="Tree181" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 6507.66, -1076.84 )
+
+[node name="Tree182" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 6971.67, 3500.4 )
+
+[node name="Tree183" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10702.9, -145.394 )
+
+[node name="Tree184" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9294.15, 2109.97 )
+
+[node name="Tree185" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4286.21, 2684.23 )
+
+[node name="Tree186" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 6655.73, 3021.9 )
+
+[node name="Tree187" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 6095.91, -1121.57 )
+
+[node name="Tree188" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 6973.86, 3006.18 )
+
+[node name="Tree189" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5277.57, 2603.42 )
+
+[node name="Tree190" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 3359.83, 2559.49 )
+
+[node name="Tree191" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4895.15, 3146.78 )
+
+[node name="Tree192" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4733.91, 3325.38 )
+
+[node name="Tree193" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4650.15, -1077.17 )
+
+[node name="Tree194" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5180.69, 3114.09 )
+
+[node name="Tree195" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 8478.32, 2589.54 )
+
+[node name="Tree196" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5422.96, -1120.89 )
+
+[node name="Tree197" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 8939.1, -69.8062 )
+
+[node name="Tree198" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7439.62, 2634.95 )
+
+[node name="Tree199" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9338.3, 687.616 )
+
+[node name="Tree200" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 6926.63, -195.061 )
+
+[node name="Tree201" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5485.6, 3342.49 )
+
+[node name="Tree202" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 6188.52, -1109.96 )
+
+[node name="Tree203" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9101.02, 2508.93 )
+
+[node name="Tree204" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10719, 3546.36 )
+
+[node name="Tree205" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5438.07, 3564.97 )
+
+[node name="Tree206" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9210.25, 875.825 )
+
+[node name="Tree207" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10718.2, 254.62 )
+
+[node name="Tree208" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4730.27, -82.4158 )
+
+[node name="Tree209" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 3997.21, 2926.12 )
+
+[node name="Tree210" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9070.59, 3355.79 )
+
+[node name="Tree211" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9050.86, 686.937 )
+
+[node name="Tree212" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7066.26, -131.224 )
+
+[node name="Tree213" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7373.15, -1141.38 )
+
+[node name="Tree214" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4220.3, 3405.2 )
+
+[node name="Tree215" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7630.73, -163.202 )
+
+[node name="Tree216" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 8397.37, -1138.23 )
+
+[node name="Tree217" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 6686.21, -98.8452 )
+
+[node name="Tree218" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5596.87, 2571.33 )
+
+[node name="Tree219" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 3468.77, 2636.72 )
+
+[node name="Tree220" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9069.23, 3150.08 )
+
+[node name="Tree221" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5598.63, -162.719 )
+
+[node name="Tree222" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4318.33, 3581.81 )
+
+[node name="Tree223" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 8206.2, -146.794 )
+
+[node name="Tree224" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 3741.89, 2575.94 )
+
+[node name="Tree225" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 8524.78, -1155.25 )
+
+[node name="Tree226" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5868.71, -65.052 )
+
+[node name="Tree227" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7181.66, 2923.23 )
+
+[node name="Tree228" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5052.91, 3565 )
+
+[node name="Tree229" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7022.37, 3612.99 )
+
+[node name="Tree230" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 6315.23, 2654.78 )
+
+[node name="Tree231" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5902.42, -1171.74 )
+
+[node name="Tree232" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 6334.21, -1185.93 )
+
+[node name="Tree233" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5725.73, 2876.56 )
+
+[node name="Tree234" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10669.1, -1012.56 )
+
+[node name="Tree235" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7871.17, -181.906 )
+
+[node name="Tree236" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 3563.2, -1188.94 )
+
+[node name="Tree237" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4314.78, 3468.16 )
+
+[node name="Tree238" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10667.5, -245.658 )
+
+[node name="Tree239" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10750.2, -819.846 )
+
+[node name="Tree240" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 7052.73, 2859.27 )
+
+[node name="Tree241" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4333.06, -722.917 )
+
+[node name="Tree242" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10154.9, -1188.61 )
+
+[node name="Tree243" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 6687.49, 2654.88 )
+
+[node name="Tree244" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 3948.27, 2783.66 )
+
+[node name="Tree245" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9034.06, -1124.81 )
+
+[node name="Tree246" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9580.93, -1136.13 )
+
+[node name="Tree247" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4314.98, 2573.71 )
+
+[node name="Tree248" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9629.1, 3659.26 )
+
+[node name="Tree249" type="StaticBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10394.7, 2206.89 )

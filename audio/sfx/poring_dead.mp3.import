@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/poring_dead.mp3-5d0ef674f7c5f7d41bb817c75085735e.mp3str"
+
+[deps]
+
+source_file="res://audio/sfx/poring_dead.mp3"
+dest_files=[ "res://.import/poring_dead.mp3-5d0ef674f7c5f7d41bb817c75085735e.mp3str" ]
+
+[params]
+
+loop=true
+loop_offset=0

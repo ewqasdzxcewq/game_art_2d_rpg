@@ -11,6 +11,17 @@ export PATH="$JAVA_HOME/bin:$PATH"
 cd "$(dirname "$0")"
 mkdir -p build
 
+# Mac zip junk (__MACOSX / ._* AppleDouble) is not real assets; Godot tries to
+# import them as PNGs and spams "Error loading image" / ERR_FILE_CORRUPT.
+strip_macos_zip_junk() {
+	local dir
+	while IFS= read -r -d '' dir; do
+		rm -rf "$dir"
+	done < <(find assets -type d -name '__MACOSX' -print0 2>/dev/null || true)
+	find assets -name '._*' -type f -delete 2>/dev/null || true
+}
+strip_macos_zip_junk
+
 build() {
 	local mode=$1 preset=$2 out=$3
 	echo "Building $out ..."

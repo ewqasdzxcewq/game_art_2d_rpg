@@ -1,0 +1,101 @@
+[gd_scene load_steps=16 format=2]
+
+[ext_resource path="res://levels/custom/custom_map.gd" type="Script" id=1]
+[ext_resource path="res://world/tilesets/woodland_ground.tres" type="TileSet" id=2]
+[ext_resource path="res://world/tilesets/desert_mesa.tres" type="TileSet" id=3]
+[ext_resource path="res://world/tilesets/woodland_decor.tres" type="TileSet" id=4]
+[ext_resource path="res://world/tilesets/desert_decor.tres" type="TileSet" id=5]
+[ext_resource path="res://vfx/ground_variation.tres" type="Material" id=6]
+[ext_resource path="res://entities/player/player.tscn" type="PackedScene" id=7]
+[ext_resource path="res://systems/camera/shake_camera.gd" type="Script" id=8]
+[ext_resource path="res://vfx/ambient_particles.tscn" type="PackedScene" id=9]
+[ext_resource path="res://ui/hud/health_ui.tscn" type="PackedScene" id=10]
+[ext_resource path="res://ui/pause/pause.tscn" type="PackedScene" id=11]
+[ext_resource path="res://systems/music_cue.gd" type="Script" id=12]
+[ext_resource path="res://audio/music/wadaiko_kabuki.ogg" type="AudioStream" id=13]
+[ext_resource path="res://vfx/vignette.tscn" type="PackedScene" id=14]
+[ext_resource path="res://vfx/world_env.tres" type="Environment" id=15]
+
+[node name="CustomMap" type="Node2D"]
+script = ExtResource( 1 )
+map_width = 96
+map_height = 64
+
+[node name="WorldTint" type="CanvasModulate" parent="." groups=[ "world_tint" ]]
+color = Color( 0.92, 0.98, 0.94, 1 )
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource( 15 )
+
+[node name="Floor" type="TileMap" parent="."]
+z_index = -2
+tile_set = ExtResource( 2 )
+cell_size = Vector2( 16, 16 )
+cell_quadrant_size = 32
+format = 1
+
+[node name="Overlay" type="TileMap" parent="Floor"]
+tile_set = ExtResource( 2 )
+cell_size = Vector2( 16, 16 )
+cell_quadrant_size = 32
+format = 1
+
+[node name="Solid" type="TileMap" parent="Floor"]
+tile_set = ExtResource( 3 )
+cell_size = Vector2( 16, 16 )
+cell_quadrant_size = 32
+format = 1
+
+[node name="Decor" type="TileMap" parent="Floor"]
+tile_set = ExtResource( 4 )
+cell_size = Vector2( 16, 16 )
+cell_quadrant_size = 64
+format = 1
+
+[node name="DesertDecor" type="TileMap" parent="Floor"]
+tile_set = ExtResource( 5 )
+cell_size = Vector2( 16, 16 )
+cell_quadrant_size = 64
+format = 1
+
+[node name="GroundVariation" type="Polygon2D" parent="."]
+z_index = -2
+material = ExtResource( 6 )
+polygon = PoolVector2Array( 0, 0, 1536, 0, 1536, 1024, 0, 1024 )
+
+[node name="Middleground" type="YSort" parent="."]
+
+[node name="Props" type="YSort" parent="Middleground"]
+
+[node name="Player" parent="Middleground" instance=ExtResource( 7 )]
+position = Vector2( 768, 512 )
+use_checkpoint = false
+
+[node name="Camera2D" type="Camera2D" parent="Middleground/Player"]
+current = true
+process_mode = 0
+smoothing_enabled = true
+smoothing_speed = 10.0
+script = ExtResource( 8 )
+
+[node name="AmbientParticles" parent="Middleground/Player/Camera2D" instance=ExtResource( 9 )]
+desert_end_x = 0.0
+
+[node name="Spawn" type="Position2D" parent="."]
+position = Vector2( 768, 512 )
+
+[node name="Border" type="StaticBody2D" parent="."]
+collision_mask = 0
+
+[node name="Vignette" parent="." instance=ExtResource( 14 )]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+layer = 5
+
+[node name="HealthUI" parent="CanvasLayer" instance=ExtResource( 10 )]
+
+[node name="Music" type="Node" parent="."]
+script = ExtResource( 12 )
+music = ExtResource( 13 )
+
+[node name="Pause" parent="." instance=ExtResource( 11 )]

@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://vfx/vignette.shader" type="Shader" id=1]
+
+[sub_resource type="ShaderMaterial" id=1]
+shader = ExtResource( 1 )
+shader_param/tint = Color( 0.06, 0.03, 0.02, 1 )
+shader_param/danger_tint = Color( 0.5, 0.04, 0.06, 1 )
+shader_param/strength = 0.55
+shader_param/danger = 0.0
+shader_param/inner = 0.55
+shader_param/outer = 1.3
+
+[node name="Vignette" type="CanvasLayer"]
+
+[node name="ColorRect" type="ColorRect" parent="." groups=[ "vignette" ]]
+material = SubResource( 1 )
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2

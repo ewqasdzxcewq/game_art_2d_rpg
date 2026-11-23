@@ -1,0 +1,111 @@
+[gd_scene load_steps=15 format=2]
+
+[ext_resource path="res://levels/endless/endless.gd" type="Script" id=1]
+[ext_resource path="res://world/tilesets/woodland_ground.tres" type="TileSet" id=2]
+[ext_resource path="res://world/tilesets/woodland_decor.tres" type="TileSet" id=6]
+[ext_resource path="res://vfx/ground_variation.tres" type="Material" id=7]
+[ext_resource path="res://entities/player/player.tscn" type="PackedScene" id=3]
+[ext_resource path="res://systems/camera/shake_camera.gd" type="Script" id=4]
+[ext_resource path="res://vfx/ambient_particles.tscn" type="PackedScene" id=5]
+[ext_resource path="res://ui/hud/health_ui.tscn" type="PackedScene" id=8]
+[ext_resource path="res://ui/pause/pause.tscn" type="PackedScene" id=9]
+[ext_resource path="res://systems/music_cue.gd" type="Script" id=10]
+[ext_resource path="res://audio/music/wadaiko_kabuki.ogg" type="AudioStream" id=11]
+[ext_resource path="res://ui/theme.tres" type="Theme" id=12]
+[ext_resource path="res://vfx/vignette.tscn" type="PackedScene" id=13]
+[ext_resource path="res://vfx/world_env.tres" type="Environment" id=14]
+
+[node name="Endless" type="Node2D"]
+script = ExtResource( 1 )
+
+[node name="WorldTint" type="CanvasModulate" parent="." groups=[ "world_tint" ]]
+color = Color( 0.92, 0.98, 0.94, 1 )
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource( 14 )
+
+[node name="Floor" type="TileMap" parent="."]
+z_index = -2
+tile_set = ExtResource( 2 )
+cell_size = Vector2( 16, 16 )
+cell_quadrant_size = 32
+format = 1
+
+[node name="Grass" type="TileMap" parent="Floor"]
+tile_set = ExtResource( 2 )
+cell_size = Vector2( 16, 16 )
+cell_quadrant_size = 32
+format = 1
+
+[node name="Decor" type="TileMap" parent="Floor"]
+tile_set = ExtResource( 6 )
+cell_size = Vector2( 16, 16 )
+cell_quadrant_size = 64
+format = 1
+
+[node name="GroundVariation" type="Polygon2D" parent="."]
+z_index = -2
+material = ExtResource( 7 )
+
+[node name="Middleground" type="YSort" parent="."]
+
+[node name="Props" type="YSort" parent="Middleground"]
+
+[node name="Mobs" type="YSort" parent="Middleground"]
+
+[node name="Player" parent="Middleground" instance=ExtResource( 3 )]
+position = Vector2( 768, 512 )
+use_checkpoint = false
+
+[node name="Camera2D" type="Camera2D" parent="Middleground/Player"]
+current = true
+process_mode = 0
+smoothing_enabled = true
+smoothing_speed = 10.0
+script = ExtResource( 4 )
+
+[node name="AmbientParticles" parent="Middleground/Player/Camera2D" instance=ExtResource( 5 )]
+desert_end_x = 0.0
+
+[node name="Border" type="StaticBody2D" parent="."]
+
+[node name="SpawnTimer" type="Timer" parent="."]
+
+[node name="Vignette" parent="." instance=ExtResource( 13 )]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+layer = 5
+
+[node name="HealthUI" parent="CanvasLayer" instance=ExtResource( 8 )]
+
+[node name="Score" type="Label" parent="CanvasLayer"]
+anchor_left = 0.5
+anchor_right = 0.5
+margin_left = -160.0
+margin_top = 6.0
+margin_right = 160.0
+margin_bottom = 22.0
+theme = ExtResource( 12 )
+align = 1
+
+[node name="Banner" type="Label" parent="CanvasLayer"]
+modulate = Color( 1, 1, 1, 0 )
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -160.0
+margin_top = -72.0
+margin_right = 160.0
+margin_bottom = -32.0
+theme = ExtResource( 12 )
+align = 1
+valign = 1
+
+[node name="Music" type="Node" parent="."]
+script = ExtResource( 10 )
+music = ExtResource( 11 )
+
+[node name="Pause" parent="." instance=ExtResource( 9 )]
+
+[connection signal="timeout" from="SpawnTimer" to="." method="_on_SpawnTimer_timeout"]

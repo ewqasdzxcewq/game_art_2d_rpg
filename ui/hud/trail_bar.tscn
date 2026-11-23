@@ -1,0 +1,44 @@
+[gd_scene load_steps=6 format=2]
+
+[ext_resource path="res://ui/hud/trail_bar.gd" type="Script" id=1]
+
+[sub_resource type="StyleBoxFlat" id=1]
+bg_color = Color( 0.08, 0.06, 0.07, 0.6 )
+anti_aliasing = false
+
+[sub_resource type="StyleBoxEmpty" id=2]
+
+[sub_resource type="StyleBoxFlat" id=3]
+bg_color = Color( 0.96, 0.92, 0.84, 0.85 )
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id=4]
+bg_color = Color( 0.88, 0.24, 0.26, 1 )
+anti_aliasing = false
+
+[node name="TrailBar" type="Panel"]
+margin_right = 96.0
+margin_bottom = 4.0
+mouse_filter = 2
+custom_styles/panel = SubResource( 1 )
+script = ExtResource( 1 )
+
+[node name="Trail" type="ProgressBar" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+custom_styles/fg = SubResource( 3 )
+custom_styles/bg = SubResource( 2 )
+max_value = 10.0
+value = 10.0
+percent_visible = false
+
+[node name="Fill" type="ProgressBar" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+custom_styles/fg = SubResource( 4 )
+custom_styles/bg = SubResource( 2 )
+max_value = 10.0
+value = 10.0
+percent_visible = false

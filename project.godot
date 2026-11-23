@@ -11,14 +11,14 @@ config_version=4
 [application]
 
 config/name="The Last Ronin"
-run/main_scene="res://UI/Main Menu/MainMenu.tscn"
+run/main_scene="res://ui/main_menu/main_menu.tscn"
 config/icon="res://icon.png"
 
 [autoload]
 
-PlayerStats="*res://player/PlayerStats.tscn"
-Checkpoint="*res://assets/checkpoint/Checkpoint.gd"
-Game="*res://scripts/Game.gd"
+PlayerStats="*res://autoload/player_stats.tscn"
+Checkpoint="*res://autoload/checkpoint.gd"
+Game="*res://autoload/game.gd"
 
 [display]
 
@@ -73,5 +73,8 @@ common/physics_interpolation=true
 [rendering]
 
 quality/intended_usage/framebuffer_allocation=0
+quality/intended_usage/framebuffer_allocation.mobile=0
 2d/snapping/use_gpu_pixel_snap=true
+batching/lights/scissor_area_threshold=0.1
+batching/precision/uv_contract=true
 environment/default_environment="res://default_env.tres"
